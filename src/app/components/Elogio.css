@@ -1,0 +1,60 @@
+.background {
+  background: linear-gradient(
+      rgba(255, 254, 254, 0.185),
+      rgba(248, 248, 248, 0.24)
+    ),
+    url(../../../public/test/background.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 110vh;
+}
+.elogio-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #fdfbfb 0%, #84c7e9 100%);
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.elogio-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+  color: #333;
+}
+
+.elogio-container p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #555;
+}
+
+.imagem-elogio {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.elogio-swiper {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.elogio-container .swiper-pagination-bullet {
+  background: #0c0c0c !important;
+  opacity: 0.7 !important;
+}
+
+.elogio-container .swiper-pagination-bullet-active {
+  background: #fbfbfc !important;
+  opacity: 1 !important;
+}
+.swiper-button-next,
+.swiper-button-prev {
+  display: none;
+}
